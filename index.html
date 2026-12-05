@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhiraj Furniture | Custom Furniture, Modular Kitchens, Sofas &amp; Beds</title>
+  <meta name="description" content="Dhiraj Furniture — Complete Custom Furniture & Interior Solutions. Sabhi prakar ke furniture kaam kiye jaate hain: Modular Kitchens, Luxury Sofa Sets, Designer Beds, Wardrobes, TV Units & Woodwork." />
+
+  <!-- Google Fonts: Playfair Display (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure custom brand colors and fonts for Tailwind
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            walnut: {
+              DEFAULT: '#3B2416',
+              dark: '#28170D',
+              light: '#523422',
+            },
+            teak: {
+              DEFAULT: '#C68B59',
+              dark: '#A86F3F',
+              light: '#DFB188',
+            },
+            cream: {
+              DEFAULT: '#FAF7F2',
+              dark: '#F1EAE0',
+            },
+            charcoal: '#1F1A17',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom subtle animations and scrollbar polish */
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-teak selection:text-white">
+
+  <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-walnut/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-walnut text-teak flex items-center justify-center shadow-md group-hover:bg-walnut-dark transition-colors">
+            <!-- Custom Woodcraft Icon SVG -->
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 4l9 6.5M5 9.5V19a1 1 0 001 1h12a1 1 0 001-1V9.5M9 20v-6h6v6" />
+            </svg>
+          </div>
+          <div>
+            <span class="block font-serif text-xl sm:text-2xl font-bold text-walnut leading-tight tracking-tight">Dhiraj Furniture</span>
+            <span class="block text-[11px] uppercase tracking-widest text-teak-dark font-medium">Custom Woodcraft &amp; Interiors</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal/80">
+          <a href="#home" class="hover:text-walnut transition-colors">Home</a>
+          <a href="#services" class="hover:text-walnut transition-colors">Services</a>
+          <a href="#gallery" class="hover:text-walnut transition-colors">Gallery</a>
+          <a href="#why-us" class="hover:text-walnut transition-colors">Why Us</a>
+          <a href="#contact" class="hover:text-walnut transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop WhatsApp CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://wa.me/919800000000?text=Hello%20Dhiraj%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20custom%20furniture."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.109 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.359 2.438 1.516.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.25.219-.328.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+            </svg>
+            <span>WhatsApp Us</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+            class="md:hidden p-2.5 rounded-xl text-walnut hover:bg-cream-dark transition-colors"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-walnut/10 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-charcoal hover:bg-cream-dark">Home</a>
+      <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-charcoal hover:bg-cream-dark">Services</a>
+      <a href="#gallery" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-charcoal hover:bg-cream-dark">Gallery</a>
+      <a href="#why-us" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-charcoal hover:bg-cream-dark">Why Us</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-charcoal hover:bg-cream-dark">Contact</a>
+      <div class="pt-2">
+        <a
+          href="https://wa.me/919800000000?text=Hello%20Dhiraj%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20custom%20furniture."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-3 rounded-xl shadow-sm"
+        >
+          <span>Chat on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="home" class="relative min-h-[82vh] flex items-center overflow-hidden bg-walnut-dark">
+    <!-- Background Image -->
+    <img
+      src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1920&q=80"
+      alt="Luxury Custom Wooden Interior by Dhiraj Furniture"
+      onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/3B2416/C68B59?text=Dhiraj+Furniture';"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+    />
+    <!-- Rich Dark Walnut Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-walnut-dark/95 via-walnut/80 to-walnut-dark/45"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teak/20 border border-teak/40 text-teak-light text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
+          <span class="w-2 h-2 rounded-full bg-teak"></span>
+          <span>Bespoke Woodworking &amp; Turnkey Home Interiors</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight">
+          Dhiraj Furniture
+        </h1>
+
+        <p class="mt-4 text-lg sm:text-xl text-teak-light font-medium leading-relaxed">
+          Complete Custom Furniture &amp; Interior Solutions — <span class="italic text-cream">Sabhi Prakar Ke Furniture Kaam Kiye Jaate Hain</span>
+        </p>
+
+        <p class="mt-4 text-sm sm:text-base text-cream/85 leading-relaxed max-w-2xl">
+          From precision-engineered <strong class="text-white">Modular Kitchens</strong> and plush <strong class="text-white">Luxury Sofa Sets</strong> to hydraulic <strong class="text-white">Designer Beds</strong>, <strong class="text-white">Sliding Wardrobes</strong>, and custom teakwood craftsmanship — built directly in our workshop for lasting elegance.
+        </p>
+
+        <!-- Category Highlight Pills -->
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="px-3 py-1 rounded-lg bg-white/10 text-cream text-xs sm:text-sm border border-white/15">Modular Kitchens</span>
+          <span class="px-3 py-1 rounded-lg bg-white/10 text-cream text-xs sm:text-sm border border-white/15">Sofa Sets</span>
+          <span class="px-3 py-1 rounded-lg bg-white/10 text-cream text-xs sm:text-sm border border-white/15">Designer Beds</span>
+          <span class="px-3 py-1 rounded-lg bg-white/10 text-cream text-xs sm:text-sm border border-white/15">Wardrobes</span>
+          <span class="px-3 py-1 rounded-lg bg-white/10 text-cream text-xs sm:text-sm border border-white/15">Custom Woodwork</span>
+        </div>
+
+        <!-- Primary & Secondary CTA Buttons -->
+        <div class="mt-9 flex flex-col sm:flex-row gap-4">
+          <a
+            href="#gallery"
+            class="inline-flex items-center justify-center gap-2 bg-teak hover:bg-teak-dark text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg transition-all active:scale-95 text-center"
+          >
+            <span>View Designs</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/30 font-semibold px-7 py-3.5 rounded-xl backdrop-blur-sm transition-all active:scale-95 text-center"
+          >
+            <span>Get Free Estimate</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SERVICES SECTION ('OUR CRAFTSMANSHIP') ==================== -->
+  <section id="services" class="py-20 sm:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-semibold uppercase tracking-widest text-teak-dark">What We Build</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-walnut">Our Craftsmanship</h2>
+        <p class="mt-3 text-charcoal/75 text-sm sm:text-base">
+          Tailor-made furniture designed to fit your exact space, style, and budget — crafted with premium plywood, solid teakwood, and branded hardware.
+        </p>
+      </div>
+
+      <!-- 6 Service Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Service 1: Modular Kitchens -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80"
+              alt="Modular Kitchens"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=Modular+Kitchens';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute top-3 left-3 bg-walnut/90 text-teak-light text-xs font-semibold px-3 py-1 rounded-full">
+              Bestseller
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">Modular Kitchens</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              L-Shape, U-Shape, Parallel &amp; Island kitchens crafted with BWP waterproof plywood, acrylic/laminate shutters, and branded soft-close channels &amp; hinges.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('Modular Kitchen')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Kitchen Quote</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 2: Luxury Sofa Sets -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+              alt="Luxury Sofa Sets"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=Luxury+Sofa+Sets';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">Luxury Sofa Sets</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              Custom L-Shape loungers, classic 3+1+1 sets, and solid teakwood frames upholstered in high-density foam with stain-resistant fabric or premium leatherette.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('Sofa Set')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Sofa Quote</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 3: Designer Beds -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80"
+              alt="Designer Beds"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=Designer+Beds';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">Designer Beds</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              King &amp; Queen size beds with smooth hydraulic storage, box storage, cushioned upholstered headboards, and solid teakwood or commercial plywood builds.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('Designer Bed')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Bed Quote</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 4: Custom Wardrobes -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80"
+              alt="Custom Wardrobes"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=Custom+Wardrobes';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">Custom Wardrobes</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              Space-saving sliding door wardrobes, hinged almirahs, walk-in closets, and floor-to-ceiling loft storage with customized drawers, lockers, and mirror panels.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('Custom Wardrobe')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Wardrobe Quote</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 5: TV Units & Dining Sets -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80"
+              alt="TV Units and Dining Sets"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=TV+Units+%26+Dining';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">TV Units &amp; Dining Sets</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              Modern fluted wall-panel TV entertainment units with hidden wiring and warm LED strips, paired with elegant 4-seater &amp; 6-seater solid wood dining sets.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('TV Unit / Dining Set')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Living Quote</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 6: Complete Furniture Works & Repairs -->
+        <article class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-walnut/10">
+            <img
+              src="https://images.unsplash.com/photo-1581783898377-1c85bf937427?auto=format&fit=crop&w=800&q=80"
+              alt="Complete Furniture Works and Repairs"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x520/3B2416/FAF7F2?text=Complete+Woodwork';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-serif text-xl font-bold text-walnut">Complete Furniture Works &amp; Repairs</h3>
+            <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">
+              Carved main doors, wooden pooja mandirs, office workstations, study tables, and full furniture restoration, PU/melamine polishing &amp; repair services.
+            </p>
+            <button type="button" onclick="selectServiceAndScroll('Complete Home / Repair Work')" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teak-dark hover:text-walnut transition-colors">
+              <span>Request Custom Work</span>
+              <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. INTERACTIVE PHOTO GALLERY ==================== -->
+  <section id="gallery" class="py-20 sm:py-24 bg-cream-dark/70 border-y border-walnut/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-teak-dark">Design Inspiration</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-walnut">Our Design Gallery</h2>
+        <p class="mt-3 text-charcoal/75 text-sm sm:text-base">
+          Browse our curated furniture designs. Click any photo to view details and request a direct quote for that exact style.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div id="gallery-filters" class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
+        <button type="button" data-filter="All" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-walnut text-white shadow-sm">
+          All
+        </button>
+        <button type="button" data-filter="Modular Kitchen" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-charcoal hover:bg-walnut/10 border border-walnut/10">
+          Modular Kitchen
+        </button>
+        <button type="button" data-filter="Sofa Sets" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-charcoal hover:bg-walnut/10 border border-walnut/10">
+          Sofa Sets
+        </button>
+        <button type="button" data-filter="Beds" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-charcoal hover:bg-walnut/10 border border-walnut/10">
+          Beds
+        </button>
+        <button type="button" data-filter="Wardrobes & TV Units" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-charcoal hover:bg-walnut/10 border border-walnut/10">
+          Wardrobes &amp; TV Units
+        </button>
+      </div>
+
+      <!-- Dynamic Gallery Grid (Populated via JS) -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. WHY CHOOSE US STRIP ==================== -->
+  <section id="why-us" class="py-16 sm:py-20 bg-walnut text-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-semibold uppercase tracking-widest text-teak-light">The Dhiraj Promise</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-white">Why Homeowners Trust Us</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Badge 1 -->
+        <div class="bg-walnut-light/40 border border-teak/20 rounded-2xl p-6 text-center hover:border-teak/50 transition-colors">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-teak/20 text-teak-light flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7M18.5 2.5a2.121 2.121 0 113 3L12 15l-4 1 1-4 9.5-9.5z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-white">100% Custom Made</h3>
+          <p class="mt-2 text-sm text-cream/75">Built to your exact room dimensions, layout preferences, and color finishes.</p>
+        </div>
+
+        <!-- Badge 2 -->
+        <div class="bg-walnut-light/40 border border-teak/20 rounded-2xl p-6 text-center hover:border-teak/50 transition-colors">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-teak/20 text-teak-light flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-white">Quality Plywood &amp; Teakwood</h3>
+          <p class="mt-2 text-sm text-cream/75">Termite-resistant BWP plywood, seasoned Sagwan teak, and genuine hardware.</p>
+        </div>
+
+        <!-- Badge 3 -->
+        <div class="bg-walnut-light/40 border border-teak/20 rounded-2xl p-6 text-center hover:border-teak/50 transition-colors">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-teak/20 text-teak-light flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-white">Direct Workshop Pricing</h3>
+          <p class="mt-2 text-sm text-cream/75">No middlemen or showroom markups — transparent, honest factory-direct rates.</p>
+        </div>
+
+        <!-- Badge 4 -->
+        <div class="bg-walnut-light/40 border border-teak/20 rounded-2xl p-6 text-center hover:border-teak/50 transition-colors">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-teak/20 text-teak-light flex items-center justify-center mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-white">On-Time Delivery</h3>
+          <p class="mt-2 text-sm text-cream/75">Committed project timelines with clean, hassle-free installation at your home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CONTACT & FREE ESTIMATE SECTION ==================== -->
+  <section id="contact" class="py-20 sm:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-semibold uppercase tracking-widest text-teak-dark">Start Your Project</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-walnut">Get a Free Estimate</h2>
+        <p class="mt-3 text-charcoal/75 text-sm sm:text-base">
+          Share your requirements for a modular kitchen, sofa set, bed, or full home interior. We will get back with a transparent quote.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+        <!-- Left Column: Workshop Info Card -->
+        <div class="lg:col-span-2 bg-walnut text-cream rounded-2xl p-7 sm:p-8 shadow-lg">
+          <h3 class="font-serif text-2xl font-bold text-white">Visit Our Workshop</h3>
+          <p class="mt-2 text-sm text-cream/75">
+            Discuss your wood, laminate, fabric, and hardware samples directly with our master craftsmen.
+          </p>
+
+          <div class="mt-7 space-y-5">
+            <!-- Phone -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-teak/20 text-teak-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-teak-light font-semibold">Phone / Call</p>
+                <a href="tel:+919800000000" class="text-base font-medium text-white hover:text-teak-light transition-colors">+91 98XXX XXXXX</a>
+              </div>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-teak/20 text-teak-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-teak-light font-semibold">Working Hours</p>
+                <p class="text-base text-white">Mon - Sun: 9:30 AM - 8:30 PM</p>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-teak/20 text-teak-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-teak-light font-semibold">Workshop Address</p>
+                <p class="text-sm text-cream/90 leading-relaxed">
+                  Dhiraj Furniture Workshop, Main Furniture Market Road, Your City, India
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct WhatsApp Button -->
+          <div class="mt-8 pt-6 border-t border-white/15">
+            <a
+              href="https://wa.me/919800000000?text=Hello%20Dhiraj%20Furniture%2C%20I%20want%20a%20free%20estimate%20for%20furniture%20work."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-3.5 rounded-xl shadow-md transition-all active:scale-95"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.109 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.359 2.438 1.516.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.25.219-.328.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+              </svg>
+              <span>Message Directly on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Quote Form -->
+        <div class="lg:col-span-3 bg-white rounded-2xl p-7 sm:p-9 shadow-sm border border-walnut/10">
+          <form id="quote-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="customer-name" class="block text-sm font-semibold text-walnut mb-1.5">Your Name *</label>
+                <input
+                  id="customer-name"
+                  type="text"
+                  required
+                  placeholder="e.g., Rahul Sharma"
+                  class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/50 text-charcoal focus:outline-none focus:ring-2 focus:ring-teak focus:border-teak transition"
+                />
+              </div>
+              <div>
+                <label for="customer-phone" class="block text-sm font-semibold text-walnut mb-1.5">Phone / WhatsApp Number *</label>
+                <input
+                  id="customer-phone"
+                  type="tel"
+                  required
+                  placeholder="e.g., +91 98765 43210"
+                  class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/50 text-charcoal focus:outline-none focus:ring-2 focus:ring-teak focus:border-teak transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="furniture-type" class="block text-sm font-semibold text-walnut mb-1.5">Furniture Type *</label>
+              <select
+                id="furniture-type"
+                required
+                class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/50 text-charcoal focus:outline-none focus:ring-2 focus:ring-teak focus:border-teak transition"
+              >
+                <option value="Modular Kitchen">Modular Kitchen</option>
+                <option value="Sofa Set">Luxury Sofa Set</option>
+                <option value="Designer Bed">Designer Bed (Hydraulic / Storage)</option>
+                <option value="Custom Wardrobe">Custom Wardrobe / Almirah</option>
+                <option value="TV Unit / Dining Set">TV Unit &amp; Dining Set</option>
+                <option value="Complete Home / Repair Work">Complete Home Furniture / Repair &amp; Polishing</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="project-notes" class="block text-sm font-semibold text-walnut mb-1.5">Design Name, Dimensions or Approximate Budget</label>
+              <textarea
+                id="project-notes"
+                rows="4"
+                placeholder="Tell us about your space, preferred wood/finish, or approximate budget..."
+                class="w-full px-4 py-3 rounded-xl border border-walnut/20 bg-cream/50 text-charcoal focus:outline-none focus:ring-2 focus:ring-teak focus:border-teak transition"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-walnut hover:bg-walnut-dark text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition-all active:scale-[0.99]"
+            >
+              Submit Free Estimate Request
+            </button>
+          </form>
+
+          <!-- Inline Confirmation & Pre-filled WhatsApp Box (Shown after submit) -->
+          <div id="form-confirmation" class="hidden mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200 fade-in">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h4 class="font-semibold text-emerald-900">Estimate Request Ready!</h4>
+                <p class="mt-1 text-sm text-emerald-800">
+                  Thank you, <span id="confirm-name" class="font-semibold"></span>. Click below to send your pre-filled inquiry directly to Dhiraj Furniture on WhatsApp for the fastest response.
+                </p>
+                <a
+                  id="whatsapp-submit-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mt-3 inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-colors"
+                >
+                  <span>Send Inquiry via WhatsApp</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer class="bg-walnut-dark text-cream/80 pt-14 pb-8 border-t border-teak/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <!-- Brand Summary -->
+        <div>
+          <span class="font-serif text-2xl font-bold text-white">Dhiraj Furniture</span>
+          <p class="mt-3 text-sm leading-relaxed text-cream/70">
+            Complete Custom Furniture &amp; Interior Solutions. Sabhi prakar ke furniture kaam kiye jaate hain — Modular Kitchens, Luxury Sofa Sets, Designer Beds, Wardrobes, TV Units &amp; Solid Woodwork.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-serif text-lg font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-teak-light transition-colors">Home</a></li>
+            <li><a href="#services" class="hover:text-teak-light transition-colors">Our Craftsmanship</a></li>
+            <li><a href="#gallery" class="hover:text-teak-light transition-colors">Design Gallery</a></li>
+            <li><a href="#why-us" class="hover:text-teak-light transition-colors">Why Choose Us</a></li>
+            <li><a href="#contact" class="hover:text-teak-light transition-colors">Get Free Estimate</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Summary -->
+        <div>
+          <h4 class="font-serif text-lg font-semibold text-white mb-4">Specialties</h4>
+          <ul class="space-y-2.5 text-sm text-cream/75">
+            <li>Modular Kitchens (L / U / Island)</li>
+            <li>Teakwood &amp; Fabric Sofa Sets</li>
+            <li>Hydraulic Storage King &amp; Queen Beds</li>
+            <li>Sliding Wardrobes &amp; Wall TV Units</li>
+            <li>Furniture Polishing &amp; Repair Works</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/60">
+        <p>&copy; <span id="current-year"></span> Dhiraj Furniture. All rights reserved.</p>
+        <p>Crafted with precision &amp; passion for timeless interiors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div
+    id="lightbox-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="relative bg-cream rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-walnut/20 fade-in">
+      <!-- Close Button -->
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label="Close modal"
+        class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-walnut-dark/80 hover:bg-walnut text-white flex items-center justify-center transition-colors"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Modal Image -->
+      <div class="bg-walnut-dark max-h-[55vh] overflow-hidden flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="w-full h-full max-h-[55vh] object-cover" />
+      </div>
+
+      <!-- Modal Content -->
+      <div class="p-6 sm:p-7">
+        <span id="lightbox-category" class="inline-block text-xs font-semibold uppercase tracking-wider text-teak-dark bg-teak/15 px-3 py-1 rounded-full"></span>
+        <h3 id="lightbox-title" class="mt-2 font-serif text-2xl font-bold text-walnut"></h3>
+        <p id="lightbox-desc" class="mt-2 text-sm sm:text-base text-charcoal/80 leading-relaxed"></p>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <button
+            id="lightbox-quote-btn"
+            type="button"
+            class="flex-1 bg-walnut hover:bg-walnut-dark text-white font-semibold py-3 px-5 rounded-xl shadow-sm transition-all active:scale-95"
+          >
+            Get Quote for This Design
+          </button>
+          <button
+            id="lightbox-dismiss-btn"
+            type="button"
+            class="px-5 py-3 rounded-xl border border-walnut/20 text-walnut font-semibold hover:bg-cream-dark transition-colors"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div
+    id="toast"
+    class="fixed bottom-5 right-5 z-50 hidden bg-walnut text-white px-5 py-3.5 rounded-xl shadow-xl border border-teak/40 text-sm font-medium items-center gap-2.5 fade-in"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Replace with Dhiraj Furniture's actual 10-digit WhatsApp number with country code (e.g., 919876543210)
+    const WHATSAPP_NUMBER = '919800000000';
+
+    // ==================== GALLERY DATA (12 Curated Designs) ====================
+    const galleryItems = [
+      {
+        id: 1,
+        title: 'Warm Walnut L-Shape Modular Kitchen',
+        category: 'Modular Kitchen',
+        formType: 'Modular Kitchen',
+        description: 'Waterproof BWP plywood carcass with matte walnut & cream acrylic shutters, soft-close tandem drawers, and under-cabinet LED profile lighting.',
+        image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 2,
+        title: 'Contemporary Island Modular Kitchen',
+        category: 'Modular Kitchen',
+        formType: 'Modular Kitchen',
+        description: 'Spacious island layout with quartz countertop, tall pantry pull-out unit, built-in microwave housing, and German soft-close hardware.',
+        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 3,
+        title: 'U-Shape Teak & White Modular Kitchen',
+        category: 'Modular Kitchen',
+        formType: 'Modular Kitchen',
+        description: 'Maximized corner storage with magic-corner baskets, chimney ducting cabinet, and scratch-resistant textured woodgrain laminates.',
+        image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 4,
+        title: 'Plush L-Shape Corner Sofa Set',
+        category: 'Sofa Sets',
+        formType: 'Sofa Set',
+        description: 'Deep-seated L-Shape sectional crafted on a seasoned hardwood frame with 40-density Sleepwell foam and breathable suede fabric.',
+        image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 5,
+        title: 'Royal Teakwood 3+1+1 Living Sofa',
+        category: 'Sofa Sets',
+        formType: 'Sofa Set',
+        description: 'Hand-finished Sagwan teakwood armrests with natural matte polish, paired with removable zippered luxury upholstery cushions.',
+        image: 'https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 6,
+        title: 'Modern Tan Leatherette Lounge Sofa',
+        category: 'Sofa Sets',
+        formType: 'Sofa Set',
+        description: 'Warm cognac-tan premium leatherette 3-seater with solid wood legs, ideal for modern living rooms and executive lounges.',
+        image: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 7,
+        title: 'King Size Hydraulic Storage Bed',
+        category: 'Beds',
+        formType: 'Designer Bed',
+        description: 'Heavy-duty hydraulic lift mechanism for effortless full-bed storage, featuring a tufted cushioned headboard and warm teak veneer.',
+        image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 8,
+        title: 'Minimalist Solid Wood Queen Bed',
+        category: 'Beds',
+        formType: 'Designer Bed',
+        description: 'Clean contemporary platform silhouette crafted in solid teakwood with floating bedside tables and warm accent paneling.',
+        image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 9,
+        title: 'Luxury Upholstered Master Bedroom Bed',
+        category: 'Beds',
+        formType: 'Designer Bed',
+        description: 'Floor-to-ceiling fabric-padded headboard with brass inlay strips, box storage drawers, and matching dresser console.',
+        image: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 10,
+        title: 'Floor-to-Ceiling Sliding Wardrobe',
+        category: 'Wardrobes & TV Units',
+        formType: 'Custom Wardrobe',
+        description: 'Smooth aluminum-track sliding doors with fluted glass & walnut laminate finish, complete with loft storage and internal organizers.',
+        image: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 11,
+        title: 'Fluted Wood Panel TV Entertainment Unit',
+        category: 'Wardrobes & TV Units',
+        formType: 'TV Unit / Dining Set',
+        description: 'Floating console drawers with marble-finish back panel, wooden louvers, concealed cable routing, and warm strip lighting.',
+        image: 'https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80'
+      },
+      {
+        id: 12,
+        title: '6-Seater Solid Teak Dining & Crockery Unit',
+        category: 'Wardrobes & TV Units',
+        formType: 'TV Unit / Dining Set',
+        description: 'Handcrafted solid wood dining table with cushioned chairs and a matching glass-front crockery showcase cabinet.',
+        image: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80'
+      }
+    ];
+
+    // ==================== MOBILE MENU TOGGLE ====================
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    // Close mobile menu when a link is clicked
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ==================== RENDER & FILTER GALLERY ====================
+    const galleryGrid = document.getElementById('gallery-grid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    function renderGallery(category = 'All') {
+      const filtered = category === 'All'
+        ? galleryItems
+        : galleryItems.filter((item) => item.category === category);
+
+      galleryGrid.innerHTML = filtered.map((item) => `
+        <div
+          onclick="openLightbox(${item.id})"
+          class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-walnut/10 transition-all duration-300 fade-in"
+        >
+          <div class="relative h-60 overflow-hidden bg-walnut/10">
+            <img
+              src="${item.image}"
+              alt="${item.title}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x600/3B2416/FAF7F2?text=${encodeURIComponent(item.title)}';"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-walnut-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+              <span class="text-white text-xs font-semibold bg-teak px-3 py-1.5 rounded-lg shadow">Click to View &amp; Get Quote</span>
+            </div>
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-teak-dark">${item.category}</span>
+            <h3 class="mt-1 font-serif text-lg font-bold text-walnut group-hover:text-teak-dark transition-colors">${item.title}</h3>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Filter button click handlers
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          b.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-charcoal hover:bg-walnut/10 border border-walnut/10';
+        });
+        btn.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-walnut text-white shadow-sm';
+        renderGallery(selected);
+      });
+    });
+
+    // Initial gallery render
+    renderGallery('All');
+
+    // ==================== LIGHTBOX MODAL LOGIC ====================
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCategory = document.getElementById('lightbox-category');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxDesc = document.getElementById('lightbox-desc');
+    const lightboxQuoteBtn = document.getElementById('lightbox-quote-btn');
+    let activeDesign = null;
+
+    function openLightbox(itemId) {
+      activeDesign = galleryItems.find((i) => i.id === itemId);
+      if (!activeDesign) return;
+
+      lightboxImg.src = activeDesign.image;
+      lightboxImg.alt = activeDesign.title;
+      lightboxImg.onerror = function () {
+        this.onerror = null;
+        this.src = `https://placehold.co/900x600/3B2416/FAF7F2?text=${encodeURIComponent(activeDesign.title)}`;
+      };
+      lightboxCategory.textContent = activeDesign.category;
+      lightboxTitle.textContent = activeDesign.title;
+      lightboxDesc.textContent = activeDesign.description;
+
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+    document.getElementById('lightbox-dismiss-btn').addEventListener('click', closeLightbox);
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+
+    // "Get Quote for This Design" button inside Lightbox
+    lightboxQuoteBtn.addEventListener('click', () => {
+      if (!activeDesign) return;
+      const typeSelect = document.getElementById('furniture-type');
+      const notesField = document.getElementById('project-notes');
+
+      typeSelect.value = activeDesign.formType;
+      notesField.value = `Interested in design: "${activeDesign.title}" (${activeDesign.category}). Please share an approximate estimate.`;
+
+      closeLightbox();
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Selected "${activeDesign.title}" for your quote!`);
+    });
+
+    // Helper for Service Card CTA buttons
+    function selectServiceAndScroll(serviceType) {
+      const typeSelect = document.getElementById('furniture-type');
+      typeSelect.value = serviceType;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Selected ${serviceType} in the quote form.`);
+    }
+
+    // ==================== QUOTE FORM & WHATSAPP INTEGRATION ====================
+    const quoteForm = document.getElementById('quote-form');
+    const formConfirmation = document.getElementById('form-confirmation');
+    const confirmName = document.getElementById('confirm-name');
+    const whatsappSubmitLink = document.getElementById('whatsapp-submit-link');
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('customer-name').value.trim();
+      const phone = document.getElementById('customer-phone').value.trim();
+      const type = document.getElementById('furniture-type').value;
+      const notes = document.getElementById('project-notes').value.trim();
+
+      if (!name || !phone) {
+        showToast('Please enter your name and phone number.');
+        return;
+      }
+
+      // Build pre-filled WhatsApp message
+      const message = [
+        `Hello Dhiraj Furniture!`,
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Furniture Requirement: ${type}`,
+        notes ? `Details / Notes: ${notes}` : ''
+      ].filter(Boolean).join('\n');
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+      confirmName.textContent = name;
+      whatsappSubmitLink.href = waUrl;
+      formConfirmation.classList.remove('hidden');
+
+      showToast('Quote details prepared! You can send them on WhatsApp now.');
+      formConfirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    // ==================== TOAST NOTIFICATION HELPER ====================
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3500);
+    }
+  </script>
+</body>
+</html>
